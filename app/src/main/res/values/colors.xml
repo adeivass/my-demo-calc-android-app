@@ -1,0 +1,9 @@
+<resources>
+    <color name="screen_background">#10131C</color>
+    <color name="display_primary">#F5F7FF</color>
+    <color name="display_secondary">#9299AB</color>
+    <color name="button_number">#202533</color>
+    <color name="button_function">#343B4C</color>
+    <color name="button_operator">#7657F6</color>
+    <color name="button_text">#F5F7FF</color>
+</resources>
